@@ -62,3 +62,4 @@ Save your own recognition profile from day one. The stock profiles are fine, but
 Anyline is a trademark of its respective owner. Anyline OCR Portable is an independent Windows utility and is not affiliated with or endorsed by the trademark holder. Recognition results depend on scan quality and document condition, so verify output before relying on it.
 
 <!-- m:9c09f33bd9 -->
+
